@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=6CE5E8&center=true&vCenter=true&multiline=true&repeat=true&width=435&height=100&lines=Full+Stack+Developer;Software+Engineer;Always+Learning+New+Things" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=6CE5E8&center=true&vCenter=true&multiline=true&repeat=true&width=435&height=100&lines=Full+Stack+Developer;Web+%26+Software+Engineer;Always+Learning+New+Things" alt="Typing SVG" />
 </div>
 
 <div align="center">
@@ -15,13 +15,13 @@
 
 ## 🚀 About Me
 
-I am a Full Stack Developer who loves crafting clean, scalable, and high-performance applications. I enjoy working across the entire stack—from creating beautiful UI experiences to architecting robust backend systems. 
+I am a Full Stack & Web Developer who loves crafting clean, scalable, and high-performance applications. I enjoy working across the entire stack—from building responsive, SEO-optimized user interfaces to architecting decoupled APIs and backend systems.
 
-- 🔭 I’m currently building **CoreDigital**, a software house offering end-to-end web and mobile application services.
-- 🎓 Awaiting graduation from **Bina Nusantara University** (Computer Science, 3.62 GPA).
-- 💼 Previously a Frontend Web Developer Intern at **HashMicro**, currently a Frontend Web Developer at **ScaleOcean**.
-- 🔬 My academic research focuses on **metric-based few-shot learning** and domain generalization for medical computer vision.
-- 💬 Ask me about **React, Next.js, Vue, Go, or Laravel**.
+- 🎓 Graduated from **Bina Nusantara University (BINUS)** with a **B.Sc. in Computer Science** (3.62 GPA).
+- 💼 Previously a Web Developer at **ScaleOcean**, and a Web Developer Intern at **HashMicro**.
+- 🔭 Co-founded **CoreDigital**, building end-to-end web and mobile solutions alongside commercial and personal full-stack products.
+- 🔬 Co-authored academic research on **metric-based few-shot learning** for medical computer vision domain generalization and served as an *IEEE Access* peer reviewer.
+- 💬 Ask me about **React, Next.js, TypeScript, Vue, Go, Laravel, or Spring Boot**.
 
 ---
 
@@ -41,14 +41,24 @@ I am a Full Stack Developer who loves crafting clean, scalable, and high-perform
 
 ### Backend
 ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white)
+![Hono](https://img.shields.io/badge/Hono-E36002?style=flat-square&logo=hono&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=flat-square&logo=mysql&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
+
+### Databases & Caching
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-00000F?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 
 ### DevOps & Tools
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
 ---
 
@@ -63,7 +73,7 @@ I am a Full Stack Developer who loves crafting clean, scalable, and high-perform
 ## 📫 Connect With Me
 
 <div align="center">
-  
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/darrenanthonybeltham/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white)](https://darrenab.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:darrenanthonybeltham@gmail.com)
